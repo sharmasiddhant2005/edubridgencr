@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper: returns true ONLY when signed in with an Admin UID listed in /admins/{uid}
+    function isAdmin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.active != false;
+    }
+
+    // Admin allowlist: owner manages entries directly in Firebase Console
+    match /admins/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false; // Never allow browser writes to admin allowlist
+    }
+
+    // Colleges: public read for students; admin-only create/edit/delete
+    match /colleges/{collegeId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Student Leads:
+    // - Verified student (Phone Auth) can create/update ONLY their own lead document
+    // - ONLY verified Admins can read all leads or delete leads
+    match /leads/{leadId} {
+      allow create: if request.auth != null
+        && request.auth.uid == leadId
+        && request.resource.data.ownerUid == request.auth.uid;
+
+      allow update: if isAdmin() || (
+        request.auth != null
+        && request.auth.uid == leadId
+        && resource.data.ownerUid == request.auth.uid
+        && request.resource.data.ownerUid == request.auth.uid
+      );
+
+      allow read, delete: if isAdmin();
+    }
+  }
+}

@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edubridge NCR — Top Delhi NCR Colleges, Fee Brochures & Admission Guidance</title>
+  <meta name="description" content="Discover verified Delhi NCR colleges across Business & Management, Engineering, Design, Hospitality & Travel. Compare fees, download official fee brochures, and get personalized recommendations from Edubridge NCR.">
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=20261220b">
+</head>
+<body>
+
+  <!-- ===========================
+       Site Header
+       =========================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Edubridge NCR Home">
+        <div class="brand-mark">
+          <img src="assets/logo.jpg" alt="EduBridge NCR Logo">
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Edubridge NCR</span>
+          <span class="brand-sub">Education Consultancy</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#streams">Streams</a>
+        <a href="#colleges">Explore Colleges</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#reviews">Student Stories</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="headerStudentSlot">
+          <!-- Populated dynamically: either Verify/Get Started CTA or Verified Student Chip -->
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="openOwnerPortalBtn" title="Owner Admin Portal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          <span class="btn-text-hide-sm">Owner Portal</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===========================
+         Hero Section
+         =========================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <img src="assets/hero-campus.jpg" alt="Modern Delhi NCR university campus at golden hour" class="hero-bg">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <div class="hero-eyebrow">
+              <span class="hero-dot"></span>
+              Admissions Open • Session 2026 - 2027 Delhi NCR
+            </div>
+            <h1>Find Your Right NCR College &amp; <em>Official Fee Brochure</em></h1>
+            <p class="hero-lead">
+              Compare verified colleges across Noida, Gurugram, Delhi, Greater Noida, Ghaziabad &amp; Faridabad. Download transparent fee brochures and receive personalized alerts from Edubridge NCR experts.
+            </p>
+
+            <form class="hero-search-bar" id="heroSearchForm">
+              <div class="hero-search-input-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                </svg>
+                <input type="text" id="heroSearchInput" placeholder="Search college, course (MBA, B.Tech, B.Des, BHM) or city...">
+              </div>
+              <button type="submit" class="btn btn-gold">
+                Search Colleges
+              </button>
+            </form>
+
+            <div class="hero-quick-streams">
+              <span class="hero-quick-label">Popular:</span>
+              <button type="button" class="hero-pill" data-quick-stream="business">Business &amp; Management</button>
+              <button type="button" class="hero-pill" data-quick-stream="engineering">Engineering</button>
+              <button type="button" class="hero-pill" data-quick-stream="design">Design</button>
+              <button type="button" class="hero-pill" data-quick-stream="hospitality">Hospitality &amp; Travel</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats-strip">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+            </div>
+            <div>
+              <div class="stat-value" id="statCollegeCount">8+</div>
+              <div class="stat-label">Featured NCR Colleges</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <div class="stat-value">15,000+</div>
+              <div class="stat-label">Students Counselled</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>
+            </div>
+            <div>
+              <div class="stat-value">100% Free</div>
+              <div class="stat-label">Fee Brochure PDFs</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div>
+              <div class="stat-value">₹4.5 Cr+</div>
+              <div class="stat-label">Merit Scholarships Guided</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         Streams Section
+         =========================== -->
+    <section class="section" id="streams">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Browse by Stream</div>
+            <h2 class="section-title">Explore Top Education Streams</h2>
+            <p class="section-subtitle">Select a stream to filter verified colleges, compare annual tuition fees, and download official brochures.</p>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="resetStreamBtn">Show All Streams</button>
+        </div>
+
+        <div class="streams-grid" id="streamsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         Colleges Directory (Student Read-Only View)
+         =========================== -->
+    <section class="section section-alt" id="colleges">
+      <div class="container">
+        <div id="recommendedBannerSlot"></div>
+
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Verified NCR Directory</div>
+            <h2 class="section-title">Search Colleges &amp; Download Fee Brochures</h2>
+            <p class="section-subtitle">Browse complete fee structures, placements, accreditations, and download official PDF brochures instantly.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="openPreferencesBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"/><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
+            Get Alerts &amp; Recommendations
+          </button>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="input-group">
+            <label for="searchInput">Search College or Course</label>
+            <input type="text" id="searchInput" class="form-control" placeholder="e.g. PGDM, B.Tech AI, Noida...">
+          </div>
+          <div class="input-group">
+            <label for="streamFilter">Education Stream</label>
+            <select id="streamFilter" class="form-control"></select>
+          </div>
+          <div class="input-group">
+            <label for="cityFilter">NCR Location</label>
+            <select id="cityFilter" class="form-control"></select>
+          </div>
+          <div class="input-group">
+            <label for="budgetFilter">Annual Fee Budget</label>
+            <select id="budgetFilter" class="form-control"></select>
+          </div>
+          <div class="input-group">
+            <label for="sortSelect">Sort By</label>
+            <select id="sortSelect" class="form-control">
+              <option value="recommended">Recommended First</option>
+              <option value="rating-desc">Top Rated</option>
+              <option value="fee-asc">Fee: Low to High</option>
+              <option value="fee-desc">Fee: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="active-filters-row">
+          <div id="resultsCountText"><strong>0</strong> colleges found</div>
+          <div class="chip-list" id="activeFilterChips"></div>
+        </div>
+
+        <div class="colleges-grid" id="collegesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         How It Works
+         =========================== -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Simple 3-Step Process</div>
+            <h2 class="section-title">How Edubridge NCR Guides You</h2>
+            <p class="section-subtitle">Transparent counselling from discovering the right stream to securing your admission offer.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Verify &amp; Share Your Goals</h3>
+            <p>Quickly verify your mobile number via OTP, share your email, and select your target education stream, course options, and preferred NCR city.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Compare Fees &amp; Brochures</h3>
+            <p>Instantly unlock and download detailed fee brochures for every partner college in Noida, Gurugram, Delhi, Greater Noida, Ghaziabad, and Faridabad.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Get Alerts &amp; Scholarships</h3>
+            <p>Receive timely admission deadline reminders, entrance cutoff guidance, and 1-on-1 scholarship support directly from Edubridge NCR advisors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         Student Stories
+         =========================== -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Trusted Across NCR</div>
+            <h2 class="section-title">What Our Students Say</h2>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <p class="testimonial-quote">“I was confused between PGDM colleges in Noida and Gurugram. Downloading the real fee brochures side-by-side through Edubridge NCR saved me weeks of phone calls, and they helped me secure a 20% merit scholarship.”</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AS</div>
+              <div>
+                <div class="author-name">Ananya Sharma</div>
+                <div class="author-meta">PGDM • Noida Campus</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-quote">“The stream recommendation step matched me with three great B.Tech AI &amp; ML colleges in Greater Noida that fit my family’s budget under ₹3.5 Lakh per year. Transparent and genuinely helpful counselling.”</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RV</div>
+              <div>
+                <div class="author-name">Rohan Verma</div>
+                <div class="author-meta">B.Tech AI &amp; ML • Greater Noida</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-quote">“Finding verified Hospitality &amp; Aviation colleges with clear hostel fees is tough online. Edubridge NCR sent instant deadline alerts and arranged my campus visit in Gurugram.”</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MK</div>
+              <div>
+                <div class="author-name">Meera Kapoor</div>
+                <div class="author-meta">BHM • Gurugram Campus</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===========================
+       Footer
+       =========================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <div class="brand-mark">
+              <img src="assets/logo.jpg" alt="EduBridge NCR Logo">
+            </div>
+            <div class="brand-text">
+              <span class="brand-name">Edubridge NCR</span>
+              <span class="brand-sub">Education Consultancy</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Empowering students across Delhi NCR to compare verified colleges, inspect transparent fee brochures, and make confident career choices.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Top Streams</h4>
+          <ul>
+            <li><a href="#colleges" data-quick-stream="business">Business &amp; Management</a></li>
+            <li><a href="#colleges" data-quick-stream="engineering">Engineering &amp; Tech</a></li>
+            <li><a href="#colleges" data-quick-stream="design">Design &amp; Architecture</a></li>
+            <li><a href="#colleges" data-quick-stream="hospitality">Hospitality &amp; Travel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>NCR Hubs</h4>
+          <ul>
+            <li><a href="#colleges" data-quick-city="Noida">Noida</a></li>
+            <li><a href="#colleges" data-quick-city="Greater Noida">Greater Noida</a></li>
+            <li><a href="#colleges" data-quick-city="Gurugram">Gurugram</a></li>
+            <li><a href="#colleges" data-quick-city="Delhi">Delhi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Counselling Desk</h4>
+          <ul>
+            <li>Sector 91, Sehatpur, Faridabad,<br>Haryana - 121013</li>
+            <li><a href="tel:+918826154600">+91 8826154600</a></li>
+            <li><a href="tel:+916306315868">+91 6306315868</a></li>
+            <li><a href="mailto:edubridgencr@gmail.com">edubridgencr@gmail.com</a></li>
+            <li>
+              <a href="https://www.instagram.com/edubridgencr/" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:#fbbf24;">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+                <span>@edubridgencr</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Edubridge NCR. All rights reserved.</div>
+        <div id="footerModeNote">Local Demo Mode — Configure <code>js/firebase-config.js</code> to enable Live Cloud Database, Storage, Admin Auth &amp; SMS OTP.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODAL 1: 2-Step Lead Generation Funnel (OTP + Stream Recommendation)
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="leadModal" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal="leadModal" aria-label="Close">&times;</button>
+
+      <div class="lead-shell">
+        <aside class="lead-sidebar">
+          <div>
+            <div class="modal-logo-badge">
+              <img src="assets/logo.jpg" alt="EduBridge NCR Logo">
+            </div>
+            <div class="badge badge-gold">Free Counselling &amp; Alerts</div>
+            <h2 id="leadModalTitle">Unlock Verified Fee Brochures &amp; Smart Matches</h2>
+            <p>Complete two quick steps so Edubridge NCR can personalize your college shortlist and send admission alerts.</p>
+            <ul class="lead-benefits">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                Instant PDF downloads of official fee structures
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                Scholarship eligibility &amp; merit discount alerts
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                Side-by-side college comparison across Delhi NCR
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                Zero spam — only verified Edubridge NCR advisors
+              </li>
+            </ul>
+          </div>
+          <div class="lead-trust-foot">
+            <strong>15,000+</strong> students guided across Noida, Gurugram, Delhi &amp; Greater Noida.
+          </div>
+        </aside>
+
+        <div class="lead-form-area">
+          <!-- Step Indicator -->
+          <div class="stepper">
+            <div class="stepper-item active" id="stepperStep1">
+              <span class="stepper-circle">1</span>
+              <span>OTP Verification</span>
+            </div>
+            <div class="stepper-line"></div>
+            <div class="stepper-item" id="stepperStep2">
+              <span class="stepper-circle">2</span>
+              <span>Recommendation &amp; Alerts</span>
+            </div>
+          </div>
+
+          <!-- STEP 1: Name, Mobile + OTP, Email -->
+          <div id="leadStep1Panel">
+            <h3 class="lead-step-title">Verify Your Contact Details</h3>
+            <p class="lead-step-desc">Enter your name, mobile number for OTP verification, and email to continue.</p>
+
+            <div class="form-field">
+              <label for="leadName">Full Name *</label>
+              <input type="text" id="leadName" class="form-control" placeholder="e.g. Rahul Sharma" autocomplete="name">
+              <div class="field-error hidden" id="errLeadName"></div>
+            </div>
+
+            <div class="form-field">
+              <label for="leadMobile">Mobile Number (for OTP Verification) *</label>
+              <div class="phone-otp-row">
+                <div class="phone-prefix-wrap">
+                  <span class="phone-prefix">+91</span>
+                  <input type="tel" id="leadMobile" maxlength="10" inputmode="numeric" placeholder="98XXXXXXXX" autocomplete="tel-national">
+                </div>
+                <button type="button" class="btn btn-navy btn-sm" id="sendOtpBtn">Send OTP</button>
+              </div>
+              <div class="field-error hidden" id="errLeadMobile"></div>
+
+              <div id="firebaseRecaptchaContainer" style="margin-top: 10px;"></div>
+
+              <!-- OTP Verification Panel -->
+              <div class="otp-panel hidden" id="otpPanel">
+                <div class="otp-demo-alert" id="otpDemoAlertBox">
+                  <span>Demo SMS OTP: <span class="otp-demo-code" id="demoOtpDisplay">000000</span></span>
+                  <button type="button" class="link-btn" id="autoFillOtpBtn" style="color: var(--blue-600);">Auto-fill</button>
+                </div>
+                <div class="otp-live-hint hidden" id="otpLiveHint" style="font-size: 0.78rem; color: var(--blue-600); font-weight: 600; margin-bottom: 10px;">
+                  Enter the 6-digit SMS code sent to your mobile number.
+                </div>
+                <div class="otp-boxes" id="otpBoxes">
+                  <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" aria-label="OTP digit 1">
+                  <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" aria-label="OTP digit 2">
+                  <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" aria-label="OTP digit 3">
+                  <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" aria-label="OTP digit 4">
+                  <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" aria-label="OTP digit 5">
+                  <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" aria-label="OTP digit 6">
+                </div>
+                <div class="otp-actions-row">
+                  <button type="button" class="btn btn-primary btn-sm" id="verifyOtpBtn">Verify OTP</button>
+                  <button type="button" class="link-btn" id="resendOtpBtn" disabled>Resend in 30s</button>
+                </div>
+                <div class="field-error hidden" id="errOtp"></div>
+              </div>
+
+              <div class="verified-strip hidden" id="otpVerifiedBadge">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+                Mobile number verified via OTP
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="leadEmail">Email Address *</label>
+              <input type="email" id="leadEmail" class="form-control" placeholder="e.g. rahul.sharma@gmail.com" autocomplete="email">
+              <div class="field-error hidden" id="errLeadEmail"></div>
+            </div>
+
+            <div class="lead-footer-bar">
+              <button type="button" class="link-btn" data-close-modal="leadModal">Browse Preview First</button>
+              <button type="button" class="btn btn-primary" id="toStep2Btn">
+                Continue to Step 2
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 2: Recommendation & Alerts (3 Options) -->
+          <div id="leadStep2Panel" class="hidden">
+            <h3 class="lead-step-title">Get Recommendation &amp; Alerts</h3>
+            <p class="lead-step-desc">To get personalized Recommendations &amp; Alerts, please share these three details:</p>
+
+            <!-- Option 1: Choose Education Stream -->
+            <div class="pref-option-block">
+              <div class="pref-option-header">
+                <div class="pref-option-label">
+                  <span class="pref-num">1</span>
+                  Choose Education Stream *
+                </div>
+                <span style="font-size: 0.72rem; color: var(--text-muted);" id="selectedStreamHint">Required</span>
+              </div>
+              <div class="stream-picker-grid" id="leadStreamGrid"></div>
+              <div class="field-error hidden" id="errLeadStream"></div>
+            </div>
+
+            <!-- Option 2: Choose Course Options -->
+            <div class="pref-option-block">
+              <div class="pref-option-header">
+                <div class="pref-option-label">
+                  <span class="pref-num">2</span>
+                  Select Course Option(s) *
+                </div>
+                <span style="font-size: 0.72rem; color: var(--text-muted);">Multi-select allowed</span>
+              </div>
+              <div class="course-pills-wrap" id="leadCoursePills">
+                <span style="font-size: 0.8rem; color: var(--text-muted);">Pick an education stream above to view courses.</span>
+              </div>
+              <div class="field-error hidden" id="errLeadCourse"></div>
+            </div>
+
+            <!-- Option 3: Preferred NCR City, Budget & Alerts -->
+            <div class="pref-option-block">
+              <div class="pref-option-header">
+                <div class="pref-option-label">
+                  <span class="pref-num">3</span>
+                  Preferred NCR City, Budget &amp; Alerts
+                </div>
+              </div>
+              <div class="city-budget-grid">
+                <select id="leadCity" class="form-control" aria-label="Preferred NCR City"></select>
+                <select id="leadBudget" class="form-control" aria-label="Annual Fee Budget"></select>
+              </div>
+              <div class="alert-toggles">
+                <label><input type="checkbox" id="alertFees" checked> Fee Brochure Updates</label>
+                <label><input type="checkbox" id="alertScholarships" checked> Scholarship Alerts</label>
+                <label><input type="checkbox" id="alertDeadlines" checked> Admission Deadlines</label>
+              </div>
+            </div>
+
+            <div class="lead-footer-bar">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <button type="button" class="btn btn-ghost btn-sm" id="backToStep1Btn">← Back</button>
+                <button type="button" class="link-btn hidden" id="studentLogoutModalBtn" style="color:var(--rose-600);">Logout</button>
+              </div>
+              <button type="button" class="btn btn-gold" id="submitLeadBtn">
+                Unlock Recommendations &amp; Brochures
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 2: College Details & Brochure Download (Student Read-Only)
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="collegeDetailModal" role="dialog" aria-modal="true" aria-labelledby="detailCollegeName">
+    <div class="modal-dialog modal-wide">
+      <button type="button" class="modal-close" data-close-modal="collegeDetailModal" aria-label="Close">&times;</button>
+      <div id="collegeDetailContent"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 3: Owner Login Gate
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="ownerLoginModal" role="dialog" aria-modal="true" aria-labelledby="ownerLoginTitle">
+    <div class="modal-dialog modal-narrow">
+      <button type="button" class="modal-close" data-close-modal="ownerLoginModal" aria-label="Close">&times;</button>
+      <div class="admin-login-body">
+        <div class="modal-logo-badge" style="border-color: rgba(15, 29, 50, 0.14); width: 64px; height: 64px; box-shadow: 0 6px 16px rgba(15, 29, 50, 0.12);">
+          <img src="assets/logo.jpg" alt="EduBridge NCR Logo">
+        </div>
+        <div class="badge badge-navy" style="margin-bottom: 12px;" id="ownerLoginBadge">🔒 Authorized Owner Only</div>
+        <h2 id="ownerLoginTitle" style="margin: 0 0 6px; font-family: var(--font-display); font-size: 1.55rem; color: var(--navy-900);">Edubridge NCR Portal</h2>
+        <p style="margin: 0 0 16px; font-size: 0.86rem; color: var(--text-secondary);">Restricted owner access. Only the registered Edubridge NCR owner with a verified mobile number or email can sign in.</p>
+
+        <!-- Lockout Alert Banner -->
+        <div class="demo-creds-box hidden" id="ownerLockoutBanner" style="background: var(--rose-50); border-color: #fecdd3; color: var(--rose-600);"></div>
+
+        <!-- VIEW A: Main Owner Login Form -->
+        <form id="ownerLoginForm">
+          <div class="form-field">
+            <label for="adminUsername" id="adminUsernameLabel">Owner Email / Mobile / Username</label>
+            <input type="text" id="adminUsername" class="form-control" required placeholder="Registered email, +91 mobile or username" autocomplete="username">
+          </div>
+          <div class="form-field">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;gap:8px;">
+              <label for="adminPassword" style="margin:0;">Password</label>
+              <button type="button" class="link-btn" id="openOwnerRecoveryBtn" style="font-size:0.76rem;color:var(--blue-600);">Forgot Username / Password?</button>
+            </div>
+            <input type="password" id="adminPassword" class="form-control" required placeholder="••••••••" autocomplete="current-password">
+            <div class="field-error hidden" id="errAdminLogin"></div>
+          </div>
+          <button type="submit" class="btn btn-navy" id="adminLoginSubmitBtn" style="width: 100%; margin-top: 6px;">Sign In Securely</button>
+        </form>
+
+        <!-- VIEW B: Owner 2FA OTP Step (when enabled in Security Settings) -->
+        <div id="owner2faPanel" class="hidden">
+          <div class="otp-panel" style="margin-top:0;">
+            <div style="font-weight:700;font-size:0.86rem;color:var(--navy-900);margin-bottom:4px;">2-Step Owner Verification</div>
+            <div style="font-size:0.78rem;color:var(--text-secondary);margin-bottom:10px;" id="owner2faHint">Enter the 6-digit OTP sent to your registered owner mobile number.</div>
+            <div class="otp-demo-alert hidden" id="owner2faDemoBox">
+              <span>Local OTP: <span class="otp-demo-code" id="owner2faDemoCode">000000</span></span>
+            </div>
+            <input type="text" id="owner2faInput" class="form-control" maxlength="6" inputmode="numeric" placeholder="Enter 6-digit OTP" style="font-family:var(--font-mono);text-align:center;letter-spacing:0.2em;font-weight:700;">
+            <div class="field-error hidden" id="errOwner2fa"></div>
+            <div style="display:flex;gap:8px;margin-top:12px;">
+              <button type="button" class="btn btn-outline btn-sm" id="cancelOwner2faBtn" style="flex:1;">Back</button>
+              <button type="button" class="btn btn-primary btn-sm" id="verifyOwner2faBtn" style="flex:1.4;">Verify &amp; Enter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIEW C: Forgot Username / Password Recovery Flow -->
+        <div id="ownerRecoveryPanel" class="hidden">
+          <div style="display:flex;gap:6px;margin-bottom:14px;background:var(--bg-subtle);padding:4px;border-radius:10px;">
+            <button type="button" class="btn btn-sm btn-navy" id="recModeUsernameBtn" style="flex:1;">Forgot Username</button>
+            <button type="button" class="btn btn-sm btn-ghost" id="recModePasswordBtn" style="flex:1;">Forgot Password</button>
+          </div>
+
+          <p style="margin:0 0 12px;font-size:0.82rem;color:var(--text-secondary);" id="recoveryModeHint">
+            Enter your registered <strong>Owner Email</strong> or <strong>10-digit Mobile Number</strong> to verify ownership and recover your username.
+          </p>
+
+          <div class="form-field">
+            <label for="recoveryContactInput" id="recoveryContactLabel">Registered Owner Email or Mobile *</label>
+            <input type="text" id="recoveryContactInput" class="form-control" placeholder="Enter registered email or 10-digit mobile">
+            <div class="field-error hidden" id="errOwnerRecovery"></div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-sm" id="sendRecoveryCodeBtn" style="width:100%;">Verify Owner &amp; Send OTP</button>
+
+          <!-- Step 2 inside Recovery (Demo Mode OTP + Result / New Password) -->
+          <div id="recoveryOtpBlock" class="otp-panel hidden" style="margin-top:12px;">
+            <div class="otp-demo-alert hidden" id="recoveryDemoAlert">
+              <span>Local Recovery OTP: <span class="otp-demo-code" id="recoveryDemoOtp">000000</span></span>
+            </div>
+            <div class="form-field" style="margin-bottom:8px;">
+              <label for="recoveryOtpInput">Enter 6-Digit Verification OTP</label>
+              <input type="text" id="recoveryOtpInput" class="form-control" maxlength="6" inputmode="numeric" placeholder="000000" style="font-family:var(--font-mono);text-align:center;letter-spacing:0.18em;font-weight:700;">
+            </div>
+            <button type="button" class="btn btn-navy btn-sm" id="verifyRecoveryOtpBtn" style="width:100%;">Verify OTP</button>
+            <div class="field-error hidden" id="errRecoveryOtp"></div>
+          </div>
+
+          <!-- Revealed Username Result -->
+          <div id="recoveryUsernameResult" class="hidden" style="margin-top:12px;padding:12px;border-radius:12px;background:var(--emerald-50);border:1px solid #a7f3d0;font-size:0.84rem;color:#065f46;"></div>
+
+          <!-- Reset Password Form (shown after OTP verified) -->
+          <div id="recoveryNewPasswordBlock" class="hidden" style="margin-top:12px;padding:14px;border-radius:12px;background:var(--bg-page);border:1px solid var(--border-strong);">
+            <div class="form-field">
+              <label for="recoveryNewPass">New Owner Password (min 6 chars)</label>
+              <input type="password" id="recoveryNewPass" class="form-control" minlength="6" placeholder="Strong new password">
+            </div>
+            <div class="form-field">
+              <label for="recoveryConfirmPass">Confirm New Password</label>
+              <input type="password" id="recoveryConfirmPass" class="form-control" minlength="6" placeholder="Re-enter new password">
+              <div class="field-error hidden" id="errRecoveryReset"></div>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" id="confirmRecoveryResetBtn" style="width:100%;">Save New Password</button>
+          </div>
+
+          <div style="margin-top:14px;text-align:center;">
+            <button type="button" class="link-btn" id="backToOwnerLoginBtn" style="color:var(--navy-900);">← Back to Owner Login</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 4: Owner / Admin Dashboard (Add Colleges, Brochures, Images & Leads)
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="ownerDashboardModal" role="dialog" aria-modal="true" aria-labelledby="ownerDashTitle">
+    <div class="modal-dialog modal-admin">
+      <button type="button" class="modal-close" data-close-modal="ownerDashboardModal" aria-label="Close" style="background: rgba(255,255,255,0.16); border-color: rgba(255,255,255,0.25); color: #fff;">&times;</button>
+
+      <div class="admin-header">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px;">
+            <h2 id="ownerDashTitle">Edubridge NCR — Owner Console</h2>
+            <span class="badge badge-gold" id="cloudStatusBadge">Local Demo Mode</span>
+          </div>
+          <p id="ownerDashSub">Manage colleges, campus images, downloadable fee brochures, and captured student leads.</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <button type="button" class="btn btn-gold btn-sm hidden" id="syncStarterCollegesBtn">Sync Colleges to Cloud</button>
+          <button type="button" class="btn btn-white-glass btn-sm" id="changeAdminPassBtn">Security &amp; Recovery</button>
+          <button type="button" class="btn btn-white-glass btn-sm" id="adminLogoutBtn">Logout</button>
+        </div>
+      </div>
+
+      <!-- Inline Owner Security & Recovery Settings Panel -->
+      <div class="admin-form-card hidden" id="changePasswordCard" style="margin: 18px 28px 0;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+          <div>
+            <h3 style="margin:0;font-family:var(--font-display);font-size:1.08rem;color:var(--navy-900);">Owner Security &amp; Recovery Settings</h3>
+            <p style="margin:2px 0 0;font-size:0.78rem;color:var(--text-muted);" id="securityPanelSubtitle">Only the registered email &amp; mobile below can recover username, reset password, or access the Owner Portal.</p>
+          </div>
+          <button type="button" class="btn btn-ghost btn-sm" id="cancelChangePassBtn">Close</button>
+        </div>
+        <form id="changePasswordForm">
+          <div class="admin-form-grid">
+            <div class="form-field" id="secUsernameField" style="margin:0;">
+              <label for="secOwnerUsername">Owner Username</label>
+              <input type="text" id="secOwnerUsername" class="form-control" minlength="3" placeholder="admin">
+            </div>
+            <div class="form-field" id="secEmailField" style="margin:0;">
+              <label for="secOwnerEmail">Registered Owner Email</label>
+              <input type="email" id="secOwnerEmail" class="form-control" placeholder="owner@edubridgencr.in">
+            </div>
+            <div class="form-field" id="secMobileField" style="margin:0;">
+              <label for="secOwnerMobile">Registered Owner Mobile (+91)</label>
+              <input type="tel" id="secOwnerMobile" class="form-control" maxlength="10" inputmode="numeric" placeholder="98XXXXXXXX">
+            </div>
+            <div class="form-field" style="margin:0;">
+              <label for="newAdminPassword">New Password (leave blank to keep current)</label>
+              <input type="password" id="newAdminPassword" class="form-control" minlength="6" placeholder="Min 6 characters">
+            </div>
+            <div class="form-field span-2" id="sec2faField" style="margin:0;">
+              <label style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:0.84rem;font-weight:600;color:var(--navy-900);">
+                <input type="checkbox" id="secRequireOtpToggle">
+                Require 6-digit OTP verification on Owner Login (extra owner-only protection)
+              </label>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;flex-wrap:wrap;">
+            <span style="font-size:0.74rem;color:var(--text-muted);" id="securityLiveTip">For server-enforced owner-only security online, activate Firebase Auth in <code>js/firebase-config.js</code>.</span>
+            <button type="submit" class="btn btn-primary btn-sm">Save Security Settings</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-kpi-row" id="adminKpiRow"></div>
+
+      <div class="admin-tabs">
+        <button type="button" class="admin-tab active" data-admin-tab="colleges">
+          Manage Colleges (<span id="adminCollegeTabCount">0</span>)
+        </button>
+        <button type="button" class="admin-tab" data-admin-tab="leads">
+          Student Leads CRM (<span id="adminLeadTabCount">0</span>)
+        </button>
+      </div>
+
+      <!-- TAB 1: Manage Colleges -->
+      <div class="admin-panel" id="adminCollegesPanel">
+        <div class="admin-toolbar">
+          <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+            <input type="text" id="adminCollegeSearch" class="form-control" style="width: 260px;" placeholder="Filter colleges...">
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="exportCollegesBackupBtn" title="Save all colleges, images &amp; brochures to a backup file">
+              Export Backup
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" id="importCollegesBackupBtn" title="Restore or upload colleges from a backup JSON file">
+              Import Backup
+            </button>
+            <input type="file" id="importCollegesFileInput" accept=".json,application/json" class="hidden">
+            <button type="button" class="btn btn-primary btn-sm" id="toggleAddCollegeFormBtn">
+              + Add New College
+            </button>
+          </div>
+        </div>
+
+        <!-- Add / Edit College Form -->
+        <div class="admin-form-card hidden" id="collegeFormCard">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+            <h3 style="margin: 0; font-family: var(--font-display); color: var(--navy-900);" id="collegeFormTitle">Add New College</h3>
+            <button type="button" class="btn btn-ghost btn-sm" id="cancelCollegeFormBtn">Cancel</button>
+          </div>
+
+          <form id="collegeForm">
+            <input type="hidden" id="editCollegeId">
+            <div class="admin-form-grid">
+              <div class="form-field">
+                <label for="cfName">College Name *</label>
+                <input type="text" id="cfName" class="form-control" required placeholder="e.g. Indraprastha Institute of Management">
+              </div>
+
+              <div class="form-field">
+                <label for="cfCity">NCR City *</label>
+                <select id="cfCity" class="form-control" required></select>
+              </div>
+
+              <div class="form-field">
+                <label for="cfStream">Primary Education Stream *</label>
+                <select id="cfStream" class="form-control" required></select>
+              </div>
+
+              <div class="form-field">
+                <label for="cfFeeLabel">Display Fee Range *</label>
+                <input type="text" id="cfFeeLabel" class="form-control" required placeholder="e.g. ₹2.2L – ₹4.8L / yr">
+              </div>
+
+              <div class="form-field">
+                <label for="cfFeeMin">Min Annual Fee (₹ number for filter/sort)</label>
+                <input type="number" id="cfFeeMin" class="form-control" min="0" placeholder="220000">
+              </div>
+
+              <div class="form-field">
+                <label for="cfFeeMax">Max Annual Fee (₹ number for filter/sort)</label>
+                <input type="number" id="cfFeeMax" class="form-control" min="0" placeholder="480000">
+              </div>
+
+              <div class="form-field">
+                <label for="cfAccreditation">Accreditation / Approvals</label>
+                <input type="text" id="cfAccreditation" class="form-control" placeholder="e.g. NAAC A+ • AICTE Approved">
+              </div>
+
+              <div class="form-field">
+                <label for="cfAddress">Full Campus Address</label>
+                <input type="text" id="cfAddress" class="form-control" placeholder="Sector / Plot / Area, Delhi NCR">
+              </div>
+
+              <div class="form-field">
+                <label for="cfAvgPkg">Avg. Placement Package</label>
+                <input type="text" id="cfAvgPkg" class="form-control" placeholder="e.g. ₹7.8 LPA">
+              </div>
+
+              <div class="form-field">
+                <label for="cfHighPkg">Highest Package</label>
+                <input type="text" id="cfHighPkg" class="form-control" placeholder="e.g. ₹22.5 LPA">
+              </div>
+
+              <div class="form-field">
+                <label for="cfRating">Rating (1.0 – 5.0)</label>
+                <input type="number" id="cfRating" class="form-control" min="1" max="5" step="0.1" value="4.6">
+              </div>
+
+              <div class="form-field">
+                <label for="cfEst">Established Year</label>
+                <input type="number" id="cfEst" class="form-control" min="1900" max="2026" placeholder="2010">
+              </div>
+
+              <div class="form-field span-2">
+                <label for="cfCourses">Courses Offered (comma-separated) *</label>
+                <input type="text" id="cfCourses" class="form-control" required placeholder="e.g. MBA, PGDM, BBA, Business Analytics">
+              </div>
+
+              <div class="form-field span-2">
+                <label for="cfDescription">College Overview / Description</label>
+                <textarea id="cfDescription" class="form-control" rows="2" placeholder="Highlight campus strengths, faculty, internships, and connectivity..."></textarea>
+              </div>
+
+              <div class="form-field span-2">
+                <label for="cfHighlights">Key Highlights (one per line)</label>
+                <textarea id="cfHighlights" class="form-control" rows="2" placeholder="Up to 30% merit scholarship available&#10;AC hostel and metro shuttle connectivity"></textarea>
+              </div>
+
+              <!-- Image Upload -->
+              <div class="form-field">
+                <label>College Campus Image</label>
+                <div class="upload-box">
+                  <input type="file" id="cfImageFile" accept="image/*" style="font-size: 0.8rem; max-width: 100%;">
+                  <div style="font-size: 0.74rem; color: var(--text-muted); margin: 6px 0;">Or paste an image URL below / pick preset:</div>
+                  <input type="url" id="cfImageUrl" class="form-control" placeholder="https://..." style="font-size: 0.8rem; padding: 7px 10px;">
+                  <div class="preset-img-row" id="presetImageRow"></div>
+                  <img id="cfImagePreview" src="assets/hero-campus.jpg" alt="Preview" class="upload-preview-img">
+                </div>
+              </div>
+
+              <!-- Fee Brochure Upload -->
+              <div class="form-field">
+                <label>Fee Brochure Upload (PDF / Image / DOC)</label>
+                <div class="upload-box" style="display: flex; flex-direction: column; justify-content: center; min-height: 222px;">
+                  <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="var(--blue-600)" stroke-width="1.8" style="margin: 0 auto 8px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3-3 3 3"/></svg>
+                  <input type="file" id="cfBrochureFile" accept=".pdf,.png,.jpg,.jpeg,.doc,.docx" style="font-size: 0.8rem; max-width: 100%; margin: 0 auto;">
+                  <div id="cfBrochureStatus" style="font-size: 0.78rem; color: var(--text-secondary); margin-top: 10px;">
+                    Optional: If no PDF is uploaded, Edubridge NCR auto-generates a branded PDF fee brochure from the fee rows below!
+                  </div>
+                </div>
+              </div>
+
+              <!-- Dynamic Fee Structure Rows -->
+              <div class="form-field span-2">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                  <label style="margin: 0;">Fee Structure Table Rows</label>
+                  <button type="button" class="btn btn-outline btn-sm" id="addFeeRowBtn">+ Add Program Row</button>
+                </div>
+                <div id="feeRowsContainer"></div>
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px;">
+              <button type="button" class="btn btn-outline" id="cancelCollegeFormBtn2">Cancel</button>
+              <button type="submit" class="btn btn-primary" id="saveCollegeBtn">Save College &amp; Publish</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="fee-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>College</th>
+                <th>City</th>
+                <th>Stream</th>
+                <th>Fee Range</th>
+                <th>Brochure</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminCollegesTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 2: Student Leads CRM -->
+      <div class="admin-panel hidden" id="adminLeadsPanel">
+        <div class="admin-toolbar">
+          <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+            <input type="text" id="adminLeadSearch" class="form-control" style="width: 240px;" placeholder="Search name, phone, email...">
+            <select id="adminLeadStreamFilter" class="form-control" style="width: 210px;"></select>
+          </div>
+          <div style="display: flex; gap: 8px;">
+            <button type="button" class="btn btn-gold btn-sm" id="exportLeadsCsvBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Export Leads CSV
+            </button>
+          </div>
+        </div>
+
+        <div class="fee-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Student</th>
+                <th>Mobile (OTP)</th>
+                <th>Email</th>
+                <th>Stream &amp; Courses</th>
+                <th>City &amp; Budget</th>
+                <th>Brochures</th>
+                <th>Date</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="adminLeadsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Firebase v10 Compat SDKs (Activated automatically when js/firebase-config.js is enabled) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js"></script>
+
+  <script src="js/firebase-config.js?v=20261220b"></script>
+  <script src="js/cloud.js?v=20261220b"></script>
+  <script src="js/data.js?v=20261220b"></script>
+  <script src="js/storage.js?v=20261220b"></script>
+  <script src="js/app.js?v=20261220b"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isAdmin() {
+      return request.auth != null
+        && firestore.exists(/databases/(default)/documents/admins/$(request.auth.uid))
+        && firestore.get(/databases/(default)/documents/admins/$(request.auth.uid)).data.active != false;
+    }
+
+    // College campus images & PDF fee brochures:
+    // - Students can view images and download PDF fee brochures
+    // - ONLY verified admins can upload or delete files (max 15 MB per file)
+    match /colleges/{collegeId}/{allPaths=**} {
+      allow read: if true;
+      allow write: if isAdmin()
+        && request.resource.size < 15 * 1024 * 1024;
+      allow delete: if isAdmin();
+    }
+  }
+}
